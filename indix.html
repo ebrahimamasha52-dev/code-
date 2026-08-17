@@ -1,0 +1,104 @@
+<form action="about.html" autocomplete="off" method="post">
+
+  <b>Text input</b><br>
+  <label for="name">Name : </label>
+  <input type="text" id="name" placeholder="eenter your name"><br>
+  
+  <label for="password">Password : </label>
+  <input type="password" id="password"><br><br>
+
+  <label for="email">Email : </label>
+  <input type="email" id="email" name="email" placeholder="example@mail.com"><br><br>
+
+  <label for="age">Age : </label>
+  <input type="number" id="age" name="age" min="1" max="100"><br><br>
+
+  <label for="dob">Date : </label>
+  <input type="date" id="dob" name="dob"><br><br>
+
+  <label for="governorate">Governorate : </label>
+  <select id="governorate" name="governorate">
+    <option value="" disabled selected>Select your governorate</option>
+    <option value="Cairo">Cairo</option>
+    <option value="Giza">Giza</option>
+    <option value="Alexandria">Alexandria</option>
+    <option value="Dakahlia">Dakahlia</option>
+    <option value="Sharqia">Sharqia</option>
+    <option value="Gharbia">Gharbia</option>
+    <option value="Monufia">Monufia</option>
+    <option value="Qalyubia">Qalyubia</option>
+    <option value="Beheira">Beheira</option>
+    <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+    <option value="Faiyum">Faiyum</option>
+    <option value="Beni Suef">Beni Suef</option>
+    <option value="Minya">Minya</option>
+    <option value="Asyut">Asyut</option>
+    <option value="Sohag">Sohag</option>
+    <option value="Qena">Qena</option>
+    <option value="Luxor">Luxor</option>
+    <option value="Aswan">Aswan</option>
+    <option value="Red Sea">Red Sea</option>
+    <option value="New Valley">New Valley</option>
+    <option value="Matrouh">Matrouh</option>
+    <option value="North Sinai">North Sinai</option>
+    <option value="South Sinai">South Sinai</option>
+    <option value="Port Said">Port Said</option>
+    <option value="Suez">Suez</option>
+    <option value="Ismailia">Ismailia</option>
+    <option value="Damietta">Damietta</option>
+  </select><br><br>
+
+  <b>Radio button:</b><br>
+  <input type="radio" id="r_male" name="gender" value="Male">
+  <label for="r_male">Male</label>
+  
+  <input type="radio" id="r_female" name="gender" value="Female">
+  <label for="r_female">Female</label>
+  
+  <input type="radio" id="r_infant" name="gender" value="Infant" checked>
+  <label for="r_infant">Infant</label><br><br>
+
+  <b>Check box :</b><br>
+  <input type="checkbox" id="c_male" name="cb1" checked>
+  <label for="c_male">Male</label>
+  
+  <input type="checkbox" id="c_female" name="cb2">
+  <label for="c_female">Female</label>
+  
+  <input type="checkbox" id="c_infant" name="cb3">
+  <label for="c_infant">Infant</label><br><br>
+
+  <b>Select box :</b><br>
+  <select>
+    <option value="Male">Male</option>
+    <option value="Female" selected>Female</option>
+    <option value="Infant">Infant</option>
+  </select><br><br>
+
+  <b>Text area</b><br>
+  <textarea rows="5" cols="40">
+  </textarea><br><br>
+
+  <fieldset>
+    <legend>Search</legend>
+    
+    
+    <label for="search-input">Search : </label>
+    <input type="search" id="search-input" list="search-options" placeholder="Type to search...">
+    <datalist id="search-options">
+      <option value="HTML">
+      <option value="CSS">
+      <option value="JavaScript">
+    </datalist>
+  </fieldset><br>
+
+  <label for="mobile">Mobile Number: </label>
+  <input type="tel" id="mobile" name="mobile" pattern="^(010|012|015)[0-9]{8}$" placeholder="010XXXXXXXX" maxlength="11"><br><br>
+
+  <input type="submit" value="login">
+  <button type="submit">Register</button>
+  <br><br>
+  <input type="reset" value="clear Data">
+  <button type="reset">Clear Info</button>
+
+</form>
